@@ -5,13 +5,13 @@
   "shortName": "CUYAX",
   "tagline": "Local-first Android media downloader across 18 platforms with queue scheduling, biometric vault, and verified updates.",
   "description": "CUYAX (com.cuyax.app) is a GPL-3.0-or-later Android media downloader developed by Surya Alfarizky (@itsme.cuya) with an Obsidian-Black & Electric Pink identity. It saves videos, audio, photos, carousels, and PDFs across 18 supported platforms directly on-device without accounts, ads, or analytics tracking, backed by a persistent concurrent download queue, Android Share Sheet Quick Save, Privacy Lock (PIN + CryptoObject BiometricPrompt), and SHA-256 + certificate-pinned update verification.",
-  "status": "in_development",
-  "lifecycleStage": "development",
-  "releaseStatus": "pre_release",
+  "status": "released",
+  "lifecycleStage": "stable",
+  "releaseStatus": "released",
   "platform": "Android",
   "category": "Media Utility / Android Downloader",
-  "featured": false,
-  "recentlyUpdated": false,
+  "featured": true,
+  "recentlyUpdated": true,
   "appId": "com.cuyax.app",
   "packageName": "com.cuyax.app",
   "version": "1.0.0",
@@ -33,7 +33,13 @@
   },
   "brand": {
     "identity": "Obsidian-Black & Electric Pink",
-    "palette": ["#0B090D", "#17121A", "#FF4FA3", "#E02C84", "#F4EDF2"],
+    "palette": [
+      "#0B090D",
+      "#17121A",
+      "#FF4FA3",
+      "#E02C84",
+      "#F4EDF2"
+    ],
     "logo": {
       "assetUrl": "https://raw.githubusercontent.com/itsmecuya/CUYAX/main/assets/cuyax-mark.svg",
       "pngAssetUrl": "https://raw.githubusercontent.com/itsmecuya/CUYAX/main/assets/icon.png",
@@ -111,15 +117,15 @@
     {
       "id": "cuyax-download-queue",
       "src": "https://raw.githubusercontent.com/itsmecuya/CUYAX/main/screenshots/03-download-bubble-queue.png",
-      "alt": "CUYAX floating download bubble showing concurrent queue",
-      "caption": "Download Queue — Persistent concurrent slots, priority promotion, and pause/cancel controls.",
+      "alt": "CUYAX floating download bubble showing concurrent queue and ETA telemetry",
+      "caption": "Download Queue — Persistent concurrent slots, priority promotion, pause/resume, and speed/ETA telemetry.",
       "aspectRatio": "9:16"
     },
     {
       "id": "cuyax-settings-diagnostics",
       "src": "https://raw.githubusercontent.com/itsmecuya/CUYAX/main/screenshots/04-settings-and-diagnostics.png",
       "alt": "CUYAX System Diagnostics view inside Settings",
-      "caption": "System Diagnostics — Endpoint connectivity checks with automatic token and credential redaction.",
+      "caption": "System Diagnostics — 20-endpoint connectivity check with automatic token and credential redaction.",
       "aspectRatio": "9:16"
     },
     {
@@ -133,31 +139,30 @@
   "screenshotManifest": {
     "captured": true,
     "count": 5,
-    "method": "scripts/capture-screenshots.mjs (live Chromium 390x844 @2x)",
     "targets": [
-      "distribution/screenshots/01-splash-and-theme.png",
-      "distribution/screenshots/02-home-capture-deck.png",
-      "distribution/screenshots/03-download-bubble-queue.png",
-      "distribution/screenshots/04-settings-and-diagnostics.png",
-      "distribution/screenshots/05-about-developer-and-qris.png"
+      "screenshots/01-splash-and-theme.png",
+      "screenshots/02-home-capture-deck.png",
+      "screenshots/03-download-bubble-queue.png",
+      "screenshots/04-settings-and-diagnostics.png",
+      "screenshots/05-about-developer-and-qris.png"
     ]
   },
   "releaseCandidate": {
     "githubRepo": "itsmecuya/CUYAX",
-    "downloadUrl": null,
-    "githubReleaseUrl": null,
-    "checksumUrl": null,
-    "sha256Checksum": null,
-    "apkSize": null,
-    "releaseDate": null,
-    "note": "Keep status='in_development' and downloadUrl/sha256Checksum null until signed APK is uploaded to itsmecuya/CUYAX/releases."
+    "downloadUrl": "https://github.com/itsmecuya/CUYAX/releases/download/v1.0.0/CUYAX-v1.0.0.apk",
+    "githubReleaseUrl": "https://github.com/itsmecuya/CUYAX/releases/tag/v1.0.0",
+    "checksumUrl": "https://github.com/itsmecuya/CUYAX/releases/download/v1.0.0/SHA256SUMS.txt",
+    "sha256Checksum": "853e6b702e72557e73872f29c332bbef14c467cf7f6d8caf46771902b440c087",
+    "apkSize": "3.4 MB",
+    "releaseDate": "2026-12-11",
+    "sourceCommit": "bc550e74fb3e6c13efaba94ae55ce12caa9bd8e8"
   },
   "ecosystemRole": "Local-First Multi-Platform Media Downloader",
-  "supportStatus": "internal-only",
+  "supportStatus": "active",
   "compatibilityNotes": "Android 7.0+ (minSdk 24, targetSdk 35) supporting arm64-v8a, armeabi-v7a, and x86_64. iOS release is not yet published.",
   "roadmapNote": "Pre-release public distribution package ready; awaiting physical Android QA, real screenshot capture, signed release APK, and GPL-3.0 corresponding-source archive.",
   "links": {
-    "releases": "https://github.com/itsmecuya/CUYAX/releases",
+    "releases": "https://github.com/itsmecuya/CUYAX/releases/tag/v1.0.0",
     "repository": "https://github.com/itsmecuya/CUYAX",
     "sourceRepository": "https://github.com/itsmecuya/cuyax-android",
     "updateFeed": "https://raw.githubusercontent.com/itsmecuya/CUYAX/main/latest.json",
@@ -170,5 +175,14 @@
     "youtube": "https://www.youtube.com/@ITSME-CUYA",
     "trakteer": "https://trakteer.id/itsme.cuya",
     "saweria": "https://saweria.co/halocuya"
-  }
+  },
+  "githubRepo": "itsmecuya/CUYAX",
+  "apkSize": "3.4 MB",
+  "sha256Checksum": "853e6b702e72557e73872f29c332bbef14c467cf7f6d8caf46771902b440c087",
+  "checksumUrl": "https://github.com/itsmecuya/CUYAX/releases/download/v1.0.0/SHA256SUMS.txt",
+  "downloadUrl": "https://github.com/itsmecuya/CUYAX/releases/download/v1.0.0/CUYAX-v1.0.0.apk",
+  "githubReleaseUrl": "https://github.com/itsmecuya/CUYAX/releases/tag/v1.0.0",
+  "repositoryUrl": "https://github.com/itsmecuya/CUYAX",
+  "releaseDate": "2026-12-11",
+  "updatedAt": "2026-12-11"
 }

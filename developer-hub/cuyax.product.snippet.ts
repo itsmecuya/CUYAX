@@ -249,7 +249,51 @@ export function buildReleasedCuyaxProduct(release: {
   };
 }
 
-export const CUYAX_PRODUCT = CUYAX_PRODUCT_PRE_RELEASE;
+export const CUYAX_PRODUCT = buildReleasedCuyaxProduct({
+  version: "1.0.0",
+  versionCode: 35,
+  apkSize: "3.4 MB",
+  sha256Checksum: "853e6b702e72557e73872f29c332bbef14c467cf7f6d8caf46771902b440c087",
+  releaseDate: "2026-12-11",
+  apkAssetFileName: "CUYAX-v1.0.0.apk",
+  screenshots: [
+  {
+    "id": "cuyax-splash-theme",
+    "src": "https://raw.githubusercontent.com/itsmecuya/CUYAX/main/screenshots/01-splash-and-theme.png",
+    "alt": "CUYAX splash screen and adaptive Obsidian-Black & Electric Pink theme",
+    "caption": "Splash & Adaptive Theme — Obsidian-Black & Electric Pink identity with system theme support.",
+    "aspectRatio": "9:16"
+  },
+  {
+    "id": "cuyax-home-capture",
+    "src": "https://raw.githubusercontent.com/itsmecuya/CUYAX/main/screenshots/02-home-capture-deck.png",
+    "alt": "CUYAX home direct capture deck with live 18-platform URL detection",
+    "caption": "Direct Capture — Live 18-platform URL detection, Paste/Analyze controls, and Batch mode.",
+    "aspectRatio": "9:16"
+  },
+  {
+    "id": "cuyax-download-queue",
+    "src": "https://raw.githubusercontent.com/itsmecuya/CUYAX/main/screenshots/03-download-bubble-queue.png",
+    "alt": "CUYAX floating download bubble showing concurrent queue and ETA telemetry",
+    "caption": "Download Queue — Persistent concurrent slots, priority promotion, pause/resume, and speed/ETA telemetry.",
+    "aspectRatio": "9:16"
+  },
+  {
+    "id": "cuyax-settings-diagnostics",
+    "src": "https://raw.githubusercontent.com/itsmecuya/CUYAX/main/screenshots/04-settings-and-diagnostics.png",
+    "alt": "CUYAX System Diagnostics view inside Settings",
+    "caption": "System Diagnostics — 20-endpoint connectivity check with automatic token and credential redaction.",
+    "aspectRatio": "9:16"
+  },
+  {
+    "id": "cuyax-about-developer",
+    "src": "https://raw.githubusercontent.com/itsmecuya/CUYAX/main/screenshots/05-about-developer-and-qris.png",
+    "alt": "CUYAX About Developer profile for Surya Alfarizky and QRIS donation card",
+    "caption": "About Developer — Surya Alfarizky (@ITSME.CUYA) official channels and QRIS support card.",
+    "aspectRatio": "9:16"
+  }
+],
+});
 
 export const CUYAX_CHANGELOG_BASELINE = {
   id: 'cuyax-1.0.0',

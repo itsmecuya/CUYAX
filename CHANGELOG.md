@@ -6,7 +6,7 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) dan [S
 
 ---
 
-## [1.0.0] (Build 35) — Target Rilis Publik Awal *(Pre-Release)*
+## [1.0.0] (Build 35) — 2026-12-11
 
 ### Identitas & Arsitektur Produk
 - Penetapan identitas resmi Android: **`com.cuyax.app`** (`versionName: "1.0.0"`, `versionCode: 35`, `minSdk: 24`, Java namespace `com.mori.downloader`).
@@ -30,4 +30,4 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) dan [S
 - **YouTube**: Mengalami error HTTP 403 akibat rotasi kunci/proteksi endpoint pihak ketiga; perbaikan dijadwalkan pada siklus pembaruan scraper bertanda tangan berikutnya.
 - **SoundCloud**: Resolusi metadata track publik berjalan, sedangkan track tanpa stream MP3 progresif bergantung pada fallback HLS (`.m3u8`).
 - **Utilitas Tools Eksperimental**: Fitur Image to PDF, TikTok User Finder, dan Username Checker berstatus tahap awal dan masih memerlukan pengujian perangkat lanjutan.
-- **Status Rilis Biner**: APK rilis publik belum dipublikasikan ke `itsmecuya/CUYAX/releases` sampai seluruh gerbang CI, penandatanganan rilis, dan uji perangkat fisik selesai.
+- **Rilis Biner Resmi**: Dipublikasikan di [`itsmecuya/CUYAX/releases/tag/v1.0.0`](https://github.com/itsmecuya/CUYAX/releases/tag/v1.0.0) (Commit `bc550e74fb3e6c13efaba94ae55ce12caa9bd8e8`, APK SHA-256: `853e6b702e72557e73872f29c332bbef14c467cf7f6d8caf46771902b440c087`).

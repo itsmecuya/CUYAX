@@ -30,7 +30,9 @@ Pengunduh media Android berarsitektur <em>local-first</em> dengan identitas <str
 ---
 
 <!-- CUYAX:RELEASE_STATUS_START -->
-> **Unduhan Resmi:** Rilis Android resmi beserta berkas checksum `SHA256SUMS.txt` dan arsip *corresponding source* GPL-3.0 dipublikasikan secara terpusat di [**GitHub Releases (`itsmecuya/CUYAX/releases/latest`)**](https://github.com/itsmecuya/CUYAX/releases/latest). Pastikan berkas APK selalu diverifikasi terhadap `SHA256SUMS.txt` dan sidik jari sertifikat penandatangan resmi `3DA5A6ED49D76FB251CE45871458202FC7A8C468A8735F260FF2C749B7597856` sebelum pemasangan.
+> **Rilis Publik Aktif — CUYAX v1.0.0 (Build 35)** · Dirilis **2026-12-11**  
+> [**Unduh CUYAX-v1.0.0.apk (3.4 MB)**](https://github.com/itsmecuya/CUYAX/releases/download/v1.0.0/CUYAX-v1.0.0.apk) · [**Catatan Rilis & Aset**](https://github.com/itsmecuya/CUYAX/releases/tag/v1.0.0) · [**Verifikasi SHA256SUMS.txt**](https://github.com/itsmecuya/CUYAX/releases/download/v1.0.0/SHA256SUMS.txt)  
+> APK SHA-256: `853e6b702e72557e73872f29c332bbef14c467cf7f6d8caf46771902b440c087` · Cert Pin: `3DA5A6ED49D76FB251CE45871458202FC7A8C468A8735F260FF2C749B7597856`
 <!-- CUYAX:RELEASE_STATUS_END -->
 
 <details>
@@ -69,15 +71,13 @@ Dirancang dengan pendekatan **local-first** tanpa akun, tanpa iklan, dan tanpa p
 ## Pratinjau Antarmuka (Screenshots)
 
 <!-- CUYAX:SCREENSHOTS_START -->
-| <img src="screenshots/01-splash-and-theme.png" width="220" alt="CUYAX splash screen and adaptive Obsidian-Black & Electric Pink theme"> | <img src="screenshots/02-home-capture-deck.png" width="220" alt="CUYAX home direct capture deck with live 18-platform URL detection"> | <img src="screenshots/03-download-bubble-queue.png" width="220" alt="CUYAX floating download bubble showing concurrent queue"> |
+| <img src="screenshots/01-splash-and-theme.png" width="220" alt="CUYAX splash screen and adaptive Obsidian-Black & Electric Pink theme"> | <img src="screenshots/02-home-capture-deck.png" width="220" alt="CUYAX home direct capture deck with live 18-platform URL detection"> | <img src="screenshots/03-download-bubble-queue.png" width="220" alt="CUYAX floating download bubble showing concurrent queue and ETA telemetry"> |
 | --- | --- | --- |
 | **Splash & Adaptive Theme** | **Home & URL Detection** | **Download Bubble & Queue** |
 
 | <img src="screenshots/04-settings-and-diagnostics.png" width="220" alt="CUYAX System Diagnostics view inside Settings"> | <img src="screenshots/05-about-developer-and-qris.png" width="220" alt="CUYAX About Developer profile for Surya Alfarizky and QRIS donation card"> |
 | --- | --- |
 | **Settings & Diagnostics** | **About Developer & QRIS** |
-
-Seluruh tangkapan layar di atas diambil langsung dari runtime aplikasi CUYAX melalui [`scripts/capture-screenshots.mjs`](https://github.com/itsmecuya/cuyax-android/blob/main/scripts/capture-screenshots.mjs) tanpa rekayasa mockup maupun gambar buatan AI.
 <!-- CUYAX:SCREENSHOTS_END -->
 
 ---
